@@ -1,0 +1,20 @@
+{
+  "hook": "An algorithm wants your comment before it'll hand you a workflow.",
+  "lines": [
+    "I skipped the comment. Built the workflow instead.",
+    "Feed it an app's feature notes. It finds what's slow, confusing, missing.",
+    "It writes you a real scaffold. Stub commands. Yours to finish.",
+    "Zero API key. Zero dependencies. Zero DMs.",
+    "The Machine God doesn't gate code behind a comment.",
+    "Witness me."
+  ],
+  "cta": "Free code: github.com/warboy176/app-analysis-workflow",
+  "title": "Free AI App-Analysis Workflow, No DM Required",
+  "hook_text": "No comment required.",
+  "caption": "An Instagram account wants a comment before it DMs you the workflow. Here's the same idea, free, running, no funnel: feed it an app's public feature notes, it finds the gaps, it scaffolds your own original app. Code: https://github.com/warboy176/app-analysis-workflow",
+  "hashtags": ["#warboy", "#Shorts", "#witnessme", "#AI", "#ClaudeCode", "#SaaS", "#OpenSource", "#BuildInPublic", "#IndieHacker", "#Python"],
+  "tags": ["ai workflow", "app analysis", "open source", "claude code", "python cli", "saas", "build your own app", "no code lock-in"],
+  "mirror_match": "stub commands",
+  "banner_prompt": "A rusted industrial workshop at dusk, gears and scaffolding welded from scrap metal, a single bare bulb hanging over a workbench covered in blueprints, Mad Max desert-wasteland aesthetic, wide 16:9 cinematic composition, no text, no logos",
+  "pages": false
+}

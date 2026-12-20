@@ -1,0 +1,4 @@
+# No third-party dependencies. Everything here runs on the Python 3.10+
+# standard library alone (argparse, re, json, urllib). If you point
+# FORGE_ENDPOINT at a local Ollama server, that's a separate install
+# (https://ollama.com) -- this project itself needs nothing extra.
