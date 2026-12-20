@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>app-analysis-workflow — A free, local workflow that turns notes on an…</title>
+<meta name="description" content="A free, local workflow that turns notes on an existing app&#x27;s features into a scaffolded original app — no paid API key required.">
+<link rel="canonical" href="https://warboy176.github.io/app-analysis-workflow/">
+<meta name="robots" content="index, follow">
+<meta name="author" content="warboy176">
+<meta name="keywords" content="ai, buildinpublic, claudecode, cli, indiehacker, llm, ollama, python, saas">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="warboy176 projects">
+<meta property="og:title" content="app-analysis-workflow — A free, local workflow that turns notes on an…">
+<meta property="og:description" content="A free, local workflow that turns notes on an existing app&#x27;s features into a scaffolded original app — no paid API key required.">
+<meta property="og:url" content="https://warboy176.github.io/app-analysis-workflow/">
+<meta property="og:image" content="https://warboy176.github.io/app-analysis-workflow/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="app-analysis-workflow — A free, local workflow that turns notes on an…">
+<meta name="twitter:description" content="A free, local workflow that turns notes on an existing app&#x27;s features into a scaffolded original app — no paid API key required.">
+<meta name="twitter:image" content="https://warboy176.github.io/app-analysis-workflow/cover.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "app-analysis-workflow", "description": "A free, local workflow that turns notes on an existing app's features into a scaffolded original app — no paid API key required.", "url": "https://warboy176.github.io/app-analysis-workflow/", "codeRepository": "https://github.com/warboy176/app-analysis-workflow", "author": {"@type": "Person", "name": "warboy176", "url": "https://github.com/warboy176"}, "keywords": "ai, buildinpublic, claudecode, cli, indiehacker, llm, ollama, python, saas", "image": "https://warboy176.github.io/app-analysis-workflow/cover.png"}</script>
+<style>:root{--bg:#fbfbfa;--fg:#1d2125;--muted:#5b636b;--line:#e3e5e8;--card:#ffffff;--accent:#1f6f5c;--code:#f2f3f4}
+@media (prefers-color-scheme: dark){:root{--bg:#121416;--fg:#e6e8ea;--muted:#a2a9b0;--line:#2a2f34;--card:#1a1d20;--accent:#6fd3b8;--code:#1e2226}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--accent)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.top nav{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.top nav a{text-decoration:none}
+.top nav span{color:var(--muted);font-weight:500}
+main{max-width:860px;margin:0 auto;padding:28px 16px 48px}
+.hero h1{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.2;margin:0 0 10px}
+.lede{font-size:1.12rem;color:var(--muted);margin:0 0 18px}
+.btn{display:inline-block;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);text-decoration:none;font-weight:600;margin:0 8px 8px 0}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.readme{margin-top:26px;border-top:1px solid var(--line);padding-top:8px;overflow-wrap:anywhere}
+.readme img{max-width:100%;height:auto}
+.readme h2{margin-top:2em;padding-bottom:.25em;border-bottom:1px solid var(--line)}
+.readme pre{background:var(--code);padding:12px 14px;border-radius:8px;overflow-x:auto;line-height:1.45}
+.readme code{background:var(--code);padding:.1em .35em;border-radius:4px;font-size:.9em}.readme pre code{padding:0;background:none}
+.readme table{border-collapse:collapse;display:block;overflow-x:auto;max-width:100%}
+.readme th,.readme td{border:1px solid var(--line);padding:6px 10px;text-align:left}
+.readme blockquote{margin:0;padding:0 14px;border-left:4px solid var(--line);color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:18px 16px;text-align:center;color:var(--muted);font-size:.92rem}
+footer a{margin:0 6px}</style>
+</head>
+<body>
+<header class="top"><nav><a href="https://warboy176.github.io/">warboy176</a> <span>/ app-analysis-workflow</span></nav><a class="btn" href="https://github.com/warboy176/app-analysis-workflow">GitHub</a></header>
+<main>
+<section class="hero">
+<h1>app-analysis-workflow</h1>
+<p class="lede">No comment required.</p>
+<p><a class="btn primary" href="https://github.com/warboy176/app-analysis-workflow">View the source on GitHub</a><a class="btn" href="https://warboy176.github.io/">All warboy176 projects</a></p>
+</section>
+<article class="readme">
+<p><img src="cover.png" alt="app-analysis-workflow" width="100%"></p>
+
+<p><strong>A free, local workflow that turns notes on an existing app's features into a scaffolded original app — no paid API key required.</strong></p>
+<p>An Instagram post ("ai.flow_lab") is handing out a workflow for studying successful software, writing down what you learn, and building your own original product from it. That's a reasonable thing to want: study supported features, document the gap, build something of your own, test it. This is that idea, rebuilt as code you can actually run, with the vague parts made concrete: "study features" means feeding it text you legally copied from somewhere public, and "build your own app" means it writes a real, runnable scaffold to disk.</p>
+<h2>What it does</h2>
+<ol>
+<li><strong>Analyze</strong>: <code>analyzer.py</code> reads a plain-text file of an app's public feature notes (a changelog, an app-store description, a features page, your own review — never anything behind a login) and extracts:
+   - explicit feature lists (<code>Features: a, b, c</code> lines)
+   - feature keywords found anywhere in the text (sync, export, offline mode, dark mode, etc.)
+   - pain-point sentences (slow, confusing, expensive, limited, missing, "no X")
+   - a "do it better" idea for each pain point found
+   This runs entirely on regex and keyword matching — zero cost, zero network, deterministic.</li>
+<li><strong>Enrich (optional)</strong>: if you point <code>FORGE_ENDPOINT</code> at an OpenAI-compatible chat endpoint (an <a href="https://ollama.com">Ollama</a> server by default), the analyzer asks it to find anything the heuristics missed and merges the reply in. If the endpoint doesn't answer, the heuristic result stands on its own — nothing breaks.</li>
+<li><strong>Build</strong>: <code>app_builder.py</code> writes an original scaffold: a small stdlib-only Python CLI with one stub command per feature you decided to build, plus a <code>PRODUCT.md</code> recording what was studied and where your version should do better. It is a scaffold, not a clone — every command body is a <code>TODO</code> for you to fill in.</li>
+</ol>
+<h2>Run it</h2>
+<pre><code class="language-bash">python3 main.py examples/taskflow_notes.txt --name &quot;My Original App&quot;
+</code></pre>
+<p>This studies the included sample notes (a fictional task-management app) and writes a scaffold to <code>./build/my_original_app/</code>. Run the result:</p>
+<pre><code class="language-bash">python3 build/my_original_app/main.py --list-features
+python3 build/my_original_app/main.py &quot;dark mode&quot;
+</code></pre>
+<p>To skip LLM enrichment entirely (the default already falls back gracefully, but to force heuristics-only):</p>
+<pre><code class="language-bash">python3 main.py examples/taskflow_notes.txt --no-llm
+</code></pre>
+<p>To use a local model for enrichment, run Ollama and set:</p>
+<pre><code class="language-bash">export FORGE_ENDPOINT=&quot;http://localhost:11434/v1&quot;
+export FORGE_MODEL=&quot;llama3.2&quot;
+</code></pre>
+<p>Verify the whole thing works end to end:</p>
+<pre><code class="language-bash">python3 selftest.py
+</code></pre>
+<h2>What it is not</h2>
+<ul>
+<li>Not a SaaS-cloning tool. It never fetches, scrapes, or reverse-engineers anything — you supply the notes, and they must come from something public and legal to read.</li>
+<li>Not a code generator that writes a finished app. The scaffold is stub functions and a product doc; the actual feature logic is yours to write.</li>
+<li>Not a "million-dollar app" machine. It's a way to turn "I studied X" into a runnable starting point instead of a vague intention.</li>
+<li>Not dependent on any paid API. The default path needs nothing but Python's standard library.</li>
+</ul>
+<h2>The honest limits</h2>
+<ul>
+<li>The heuristics are simple regex and keyword matching, not real language understanding. Longer or oddly-phrased notes will produce awkward, sometimes grammatically rough "ideas" — that's the cost of zero-cost, zero-dependency analysis.</li>
+<li>The feature vocabulary is a fixed list of ~30 common software-feature words. Anything outside that list only gets picked up if it's in an explicit <code>Features:</code> line.</li>
+<li>LLM enrichment is additive, not corrective — it can add features and ideas the heuristics missed, but it doesn't currently rewrite or fix awkward heuristic phrasing.</li>
+<li>The generated scaffold is deliberately minimal (one CLI, one doc). It's a starting skeleton, not a framework.</li>
+</ul>
+<h2>How it fits together</h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>main.py</code></td>
+<td>CLI entry point: reads notes, runs analysis, writes the scaffold</td>
+</tr>
+<tr>
+<td><code>analyzer.py</code></td>
+<td>Heuristic feature/pain-point extraction + optional LLM merge</td>
+</tr>
+<tr>
+<td><code>app_builder.py</code></td>
+<td>Templates the analysis into a runnable CLI scaffold + <code>PRODUCT.md</code></td>
+</tr>
+<tr>
+<td><code>utils.py</code></td>
+<td>Regex helpers, the LLM HTTP call, file I/O</td>
+</tr>
+<tr>
+<td><code>config.py</code></td>
+<td>Env-var defaults (<code>FORGE_ENDPOINT</code>, <code>FORGE_MODEL</code>, <code>FORGE_API_KEY</code>)</td>
+</tr>
+<tr>
+<td><code>examples/taskflow_notes.txt</code></td>
+<td>Sample input notes for a fictional app</td>
+</tr>
+<tr>
+<td><code>selftest.py</code></td>
+<td>End-to-end proof it works, no network or real LLM needed</td>
+</tr>
+</tbody>
+</table>
+<p>Built by Warboy. Free, and it stays free.</p>
+</article>
+</main>
+<footer><a href="https://github.com/warboy176/app-analysis-workflow">warboy176/app-analysis-workflow on GitHub</a>&middot;<a href="https://warboy176.github.io/">All projects</a>&middot;<a href="https://github.com/warboy176">GitHub profile</a></footer>
+</body>
+</html>
