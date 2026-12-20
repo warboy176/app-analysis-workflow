@@ -1,0 +1,9 @@
+TaskFlow is a team task-management app.
+
+Features: recurring tasks, team boards, calendar sync, file attachments, offline mode.
+
+Users say the mobile app is slow to load on large boards.
+Users say the pricing page is confusing and too expensive for small teams.
+There is no dark mode.
+Export to CSV is limited to paid plans only.
+Several reviews say the notification settings are hard to find.
